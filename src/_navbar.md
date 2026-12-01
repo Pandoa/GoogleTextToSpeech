@@ -1,2 +1,4 @@
-- Translations
-  - [:uk: English](/)
+- [Setup](/setup)
+- [Support](/support)
+- [Download Plugin](https://www.fab.com/listings/1ed738da-6aac-46c2-bbee-d2b42c68c3a9 ':target=_blank')
+- [Discord](https://discord.gg/9dzAucgAS9 ':target=_blank')

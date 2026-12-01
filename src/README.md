@@ -10,6 +10,12 @@
 </div>
 </div>
 
+<div class="centered">
+<a href="https://pandoa.github.io/GoogleTextToSpeech/synth">
+<img src="https://media.fab.com/image_previews/gallery_images/623ba257-ab08-4854-83d3-f7e73c3175a3/0cdceb75-dda6-41da-b782-0283b0aa0d28.jpg" width="1920" height="1080" style="max-width:1000px;height:auto" alt="example to list the voices"/>
+</a>
+</div>
+
 <div class="pv-section">
 <div class="pv-section-header">
 <span>{{section_quick_start}}</span>
